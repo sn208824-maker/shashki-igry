@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2a5c">
+<title>Образовательные шашки</title>
+<meta name="description" content="Образовательные игры в русские шашки: информатика и цифровая грамотность, правописание наречий.">
+<style>
+  :root{--navy:#1d2a5c;--gold:#f2c14e;--ink:#1b2140;}
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    min-height:100vh;font-family:"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;color:#fff;
+    background:
+      radial-gradient(circle at 12% 8%,rgba(242,193,78,.22),transparent 40%),
+      radial-gradient(circle at 90% 95%,rgba(88,160,255,.25),transparent 45%),
+      linear-gradient(160deg,#16204a 0%,#263a7a 55%,#1a2b62 100%);
+    display:flex;flex-direction:column;align-items:center;
+    padding:max(24px,env(safe-area-inset-top)) 16px max(24px,env(safe-area-inset-bottom));
+  }
+  header{text-align:center;max-width:860px;margin:10px 0 26px}
+  .logo{font-size:clamp(40px,9vw,64px);line-height:1;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
+  h1{margin:12px 0 8px;font-size:clamp(28px,6.5vw,46px);letter-spacing:.3px;color:var(--gold);text-shadow:0 2px 8px rgba(0,0,0,.35)}
+  header p{margin:0;font-size:clamp(15px,3.4vw,19px);opacity:.92}
+  main{width:100%;max-width:920px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  @media (max-width:700px){main{grid-template-columns:1fr}}
+  .card{
+    display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:#fff;border-radius:22px;
+    overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.32);border:3px solid rgba(255,255,255,.7);
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,0,0,.4);outline:none}
+  .card:active{transform:scale(.985)}
+  .art{position:relative;height:170px;display:flex;align-items:center;justify-content:center;font-size:64px}
+  .cs .art{background:linear-gradient(135deg,#0f2b5b,#1f6fb2 60%,#39c1d6)}
+  .ru .art{background:linear-gradient(135deg,#7a2a3a,#c0563e 55%,#f0a35e)}
+  .board{position:absolute;inset:auto 14px 12px auto;width:70px;height:70px;border-radius:8px;opacity:.55;
+    background:
+      repeating-conic-gradient(#fff 0% 25%, transparent 0% 50%) 0 0/17.5px 17.5px}
+  .body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+  .tag{align-self:flex-start;font-size:13px;font-weight:700;padding:4px 11px;border-radius:999px;margin-bottom:10px}
+  .cs .tag{background:#e3f3fb;color:#155c8a}
+  .ru .tag{background:#fbe9e2;color:#9a3b2a}
+  h2{margin:0 0 8px;font-size:clamp(20px,4.4vw,25px);line-height:1.25}
+  .body p{margin:0 0 18px;font-size:16px;line-height:1.45;color:#3c4466}
+  .btn{margin-top:auto;display:block;text-align:center;padding:14px 18px;border-radius:14px;font-size:18px;font-weight:700;color:#fff}
+  .cs .btn{background:linear-gradient(135deg,#1f6fb2,#2a9fd0)}
+  .ru .btn{background:linear-gradient(135deg,#b3472f,#dd7a4a)}
+  footer{margin-top:28px;font-size:14px;opacity:.85;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" aria-hidden="true">♟️</div>
+  <h1>Образовательные шашки</h1>
+  <p>Выберите игру и нажмите «Играть». Игры открываются на телефоне, планшете и компьютере.</p>
+</header>
+<main>
+  <a class="card cs" href="./informatika/">
+    <div class="art" aria-hidden="true">💻<span class="board"></span></div>
+    <div class="body">
+      <span class="tag">Информатика · 1–11 классы</span>
+      <h2>Шашки: Информатика и цифровая грамотность</h2>
+      <p>Русские шашки, где перед каждым ходом нужно ответить на вопрос по информатике и цифровой грамотности.</p>
+      <span class="btn">▶ Играть</span>
+    </div>
+  </a>
+  <a class="card ru" href="./narechiya/">
+    <div class="art" aria-hidden="true">📖<span class="board"></span></div>
+    <div class="body">
+      <span class="tag">Русский язык</span>
+      <h2>Шашки: Правописание наречий</h2>
+      <p>Русские шашки с заданиями на правописание наречий: отвечайте правильно — и делайте ход.</p>
+      <span class="btn">▶ Играть</span>
+    </div>
+  </a>
+</main>
+<footer>Приятной и полезной игры! 🌟</footer>
+</body>
+</html>
